@@ -222,6 +222,7 @@
                         AppliedObjectModifierDuration = 3,
                     }
                 },
+                /* todo: readd when it works
                 new SelfEffect()
                 {
                     EffectCriteria = new EffectCriteria()
@@ -233,6 +234,7 @@
                         Destroy = true,
                     }
                 }
+                */
             }
         },
 
